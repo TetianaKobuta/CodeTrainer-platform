@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+build/
+
+# Дані та завантаження
+*.db
+backend/uploads/
+
+# Секрети
+.env
+# Judge0
+judge0/judge0.conf
+
+# Налаштування сервера Azure (адреса сайту)
+deploy/azure/server.conf
+link.txt
+
+# Terraform (стан і змінні з ідентифікатором підписки)
+deploy/terraform/.terraform/
+deploy/terraform/.terraform.lock.hcl
+deploy/terraform/*.tfstate*
+deploy/terraform/terraform.tfvars

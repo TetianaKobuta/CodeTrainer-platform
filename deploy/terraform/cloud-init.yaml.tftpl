@@ -1,0 +1,15 @@
+#cloud-config
+# Виконується один раз під час першого запуску віртуальної машини
+package_update: true
+packages:
+  - git
+runcmd:
+  - - bash
+    - -c
+    - |
+      cd /home/${user}
+      sudo -u ${user} git clone -b ${repo_branch} ${repo_url} code-trainer
+      echo "DOMAIN=${domain}" > code-trainer/deploy/azure/server.conf
+      chown ${user}: code-trainer/deploy/azure/server.conf
+      sudo -u ${user} -H bash code-trainer/deploy/azure/setup.sh \
+        > /var/log/codetrainer-setup.log 2>&1

@@ -1,0 +1,9 @@
+# Скопіюй у judge0.conf і заміни паролі на свої.
+REDIS_HOST=redis
+REDIS_PASSWORD=змініть_цей_пароль
+POSTGRES_HOST=db
+POSTGRES_DB=judge0
+POSTGRES_USER=judge0
+POSTGRES_PASSWORD=змініть_цей_пароль
+# дозволяє отримати результат одразу у відповіді (wait=true)
+ENABLE_WAIT_RESULT=true

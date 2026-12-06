@@ -1,0 +1,5 @@
+# Скопіюйте у terraform.tfvars і заповніть своїми значеннями
+subscription_id = "00000000-0000-0000-0000-000000000000"
+dns_label       = "codetrainer-demo"
+repo_url        = "https://github.com/<користувач>/<репозиторій>.git"
+repo_branch     = "main"

@@ -1,0 +1,9 @@
+.git
+docs
+**/node_modules
+**/build
+**/venv
+**/__pycache__
+**/.env
+**/*.db
+judge0

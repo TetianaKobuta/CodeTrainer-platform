@@ -1,0 +1,3 @@
+# Залежності для тестів (поверх requirements.txt)
+pytest
+httpx

@@ -1,0 +1,61 @@
+# CodeTrainer на власному комп'ютері + публічне посилання Cloudflare.
+# Запуск: start.bat у корені проєкту (або: docker compose -f deploy/local/docker-compose.yml up -d --build)
+name: codetrainer
+
+services:
+  db:
+    image: mysql:8.4
+    restart: unless-stopped
+    environment:
+      MYSQL_DATABASE: codetrainer
+      MYSQL_USER: codetrainer
+      MYSQL_PASSWORD: codetrainer
+      MYSQL_ROOT_PASSWORD: codetrainer-root
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_unicode_ci"]
+    volumes:
+      - db_data:/var/lib/mysql          # дані зберігаються між запусками
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-ucodetrainer", "-pcodetrainer"]
+      interval: 5s
+      timeout: 5s
+      retries: 40
+
+  backend:
+    build:
+      context: ../..
+      dockerfile: deploy/local/backend.Dockerfile
+    restart: unless-stopped
+    environment:
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_USER: codetrainer
+      DB_PASSWORD: codetrainer
+      DB_NAME: codetrainer
+      CODE_RUNNER: docker               # код учнів виконується в окремих контейнерах
+      CODE_TIME_LIMIT: "3"
+      CODE_MEMORY_LIMIT_MB: "128"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock   # доступ до Docker для пісочниці
+    depends_on:
+      db:
+        condition: service_healthy
+
+  web:
+    build:
+      context: ../..
+      dockerfile: deploy/local/web.Dockerfile
+    restart: unless-stopped
+    ports:
+      - "8080:80"                       # на цьому комп'ютері: http://localhost:8080
+    depends_on:
+      - backend
+
+  tunnel:
+    image: cloudflare/cloudflared:latest
+    restart: unless-stopped
+    command: ["tunnel", "--no-autoupdate", "--url", "http://web:80"]
+    depends_on:
+      - web
+
+volumes:
+  db_data:

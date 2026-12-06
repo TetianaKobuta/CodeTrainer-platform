@@ -1,0 +1,13 @@
+{
+  "name": "CodeTrainer",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-24.04",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
+  "forwardPorts": [8080],
+  "portsAttributes": {
+    "8080": { "label": "CodeTrainer", "onAutoForward": "notify" }
+  },
+  "postStartCommand": "bash deploy/codespaces/start.sh"
+}

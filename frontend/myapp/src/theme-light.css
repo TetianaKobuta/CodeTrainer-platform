@@ -1,0 +1,124 @@
+/* Згенеровано scripts/gen-light-theme.js — не редагуйте вручну, запускайте: npm run theme */
+
+html.theme-light { color-scheme: light; }
+html.theme-light body { background-color: #f1f5f9; color: #0f172a; }
+html:not(.theme-light) body { background-color: #0f172a; }
+
+/* базові кольори */
+.theme-light .bg-\[\#0d0d0d\] { background-color: #ffffff; }
+.theme-light .bg-\[\#0f172a\] { background-color: #f1f5f9; }
+.theme-light .bg-\[\#141414\] { background-color: #f8fafc; }
+.theme-light .bg-\[\#1a1a1a\] { background-color: #f1f5f9; }
+.theme-light .bg-\[\#1b1b1b\] { background-color: #f5f5f5; }
+.theme-light .bg-\[\#1e1e1e\] { background-color: #ffffff; }
+.theme-light .bg-\[\#1f1f20\] { background-color: #f8fafc; }
+.theme-light .bg-\[\#252526\] { background-color: #f3f4f6; }
+.theme-light .bg-emerald-800 { background-color: #d1fae5; }
+.theme-light .bg-emerald-950\/40 { background-color: rgb(209 250 229 / 0.4); }
+.theme-light .bg-rose-900\/20 { background-color: rgb(255 228 230 / 0.2); }
+.theme-light .bg-rose-950\/40 { background-color: rgb(255 228 230 / 0.4); }
+.theme-light .bg-slate-700 { background-color: #e2e8f0; }
+.theme-light .bg-slate-700\/30 { background-color: rgb(226 232 240 / 0.3); }
+.theme-light .bg-slate-800 { background-color: #ffffff; }
+.theme-light .bg-slate-800\/30 { background-color: rgb(255 255 255 / 0.3); }
+.theme-light .bg-slate-800\/50 { background-color: rgb(255 255 255 / 0.5); }
+.theme-light .bg-slate-800\/80 { background-color: rgb(255 255 255 / 0.8); }
+.theme-light .bg-slate-800\/90 { background-color: rgb(255 255 255 / 0.9); }
+.theme-light .bg-slate-900 { background-color: #f1f5f9; }
+.theme-light .bg-slate-900\/40 { background-color: rgb(241 245 249 / 0.4); }
+.theme-light .bg-slate-900\/50 { background-color: rgb(241 245 249 / 0.5); }
+.theme-light .bg-slate-900\/60 { background-color: rgb(241 245 249 / 0.6); }
+.theme-light .bg-slate-900\/70 { background-color: rgb(241 245 249 / 0.7); }
+.theme-light .bg-slate-900\/80 { background-color: rgb(241 245 249 / 0.8); }
+.theme-light .bg-slate-950 { background-color: #f8fafc; }
+.theme-light .border-\[\#2a2a2a\] { border-color: #e5e7eb; }
+.theme-light .border-\[\#333\] { border-color: #d1d5db; }
+.theme-light .border-\[\#3a3a3a\] { border-color: #d1d5db; }
+.theme-light .border-\[\#4a4a4a\] { border-color: #94a3b8; }
+.theme-light .border-emerald-900 { border-color: #a7f3d0; }
+.theme-light .border-rose-900 { border-color: #fecdd3; }
+.theme-light .border-rose-950\/30 { border-color: rgb(254 205 211 / 0.3); }
+.theme-light .border-slate-600 { border-color: #cbd5e1; }
+.theme-light .border-slate-600\/40 { border-color: rgb(203 213 225 / 0.4); }
+.theme-light .border-slate-700 { border-color: #cbd5e1; }
+.theme-light .border-slate-700\/30 { border-color: rgb(203 213 225 / 0.3); }
+.theme-light .border-slate-700\/60 { border-color: rgb(203 213 225 / 0.6); }
+.theme-light .border-slate-800 { border-color: #e2e8f0; }
+.theme-light .divide-slate-700\/50 > :not([hidden]) ~ :not([hidden]) { border-color: rgb(203 213 225 / 0.5); }
+.theme-light .divide-slate-700\/60 > :not([hidden]) ~ :not([hidden]) { border-color: rgb(203 213 225 / 0.6); }
+.theme-light .divide-slate-800 > :not([hidden]) ~ :not([hidden]) { border-color: #e2e8f0; }
+.theme-light .fill-amber-200 { fill: #b45309; }
+.theme-light .fill-slate-400 { fill: #475569; }
+.theme-light .placeholder-slate-500::placeholder { color: #64748b; }
+.theme-light .placeholder-slate-600::placeholder { color: #64748b; }
+.theme-light .stroke-slate-700 { stroke: #cbd5e1; }
+.theme-light .text-amber-300 { color: #b45309; }
+.theme-light .text-amber-400 { color: #b45309; }
+.theme-light .text-amber-500 { color: #b45309; }
+.theme-light .text-amber-500\/80 { color: rgb(180 83 9 / 0.8); }
+.theme-light .text-emerald-100 { color: #047857; }
+.theme-light .text-emerald-300 { color: #047857; }
+.theme-light .text-emerald-400 { color: #047857; }
+.theme-light .text-emerald-500 { color: #047857; }
+.theme-light .text-rose-200 { color: #be123c; }
+.theme-light .text-rose-300 { color: #be123c; }
+.theme-light .text-rose-300\/90 { color: rgb(190 18 60 / 0.9); }
+.theme-light .text-rose-400 { color: #be123c; }
+.theme-light .text-rose-500 { color: #be123c; }
+.theme-light .text-sky-300 { color: #0369a1; }
+.theme-light .text-sky-400 { color: #0369a1; }
+.theme-light .text-slate-100 { color: #0f172a; }
+.theme-light .text-slate-200 { color: #1e293b; }
+.theme-light .text-slate-300 { color: #334155; }
+.theme-light .text-slate-400 { color: #475569; }
+.theme-light .text-slate-500 { color: #64748b; }
+.theme-light .text-slate-600 { color: #64748b; }
+.theme-light .text-slate-700 { color: #94a3b8; }
+.theme-light .text-white:not([class*="bg-blue-"]):not([class*="bg-green-"]):not([class*="bg-emerald-"]):not([class*="bg-amber-"]):not([class*="bg-rose-"]):not([class*="bg-red-"]):not([class*="bg-sky-"]):not([class*="bg-indigo-"]):not([class*="bg-orange-"]):not([class*="bg-purple-"]):not([class*="bg-teal-"]):not([class*="bg-cyan-"]):not([class*="bg-yellow-"]):not([class*="bg-lime-"]):not([class*="bg-pink-"]):not([class*="bg-violet-"]):not([class*="bg-fuchsia-"]) { color: #0f172a; }
+
+/* стани: hover, focus, ... */
+.theme-light .focus-within\:border-amber-500:focus-within { border-color: #f59e0b; }
+.theme-light .focus\:border-amber-500:focus { border-color: #f59e0b; }
+.theme-light .focus\:border-emerald-500:focus { border-color: #10b981; }
+.theme-light .focus\:border-sky-500:focus { border-color: #0ea5e9; }
+.theme-light .focus\:ring-amber-500\/30:focus { --tw-ring-color: rgb(245 158 11 / 0.3); }
+.theme-light .group:hover .group-hover\:text-amber-400 { color: #b45309; }
+.theme-light .hover\:bg-amber-400:hover { background-color: #fbbf24; }
+.theme-light .hover\:bg-amber-500:hover { background-color: #f59e0b; }
+.theme-light .hover\:bg-emerald-400:hover { background-color: #34d399; }
+.theme-light .hover\:bg-emerald-500:hover { background-color: #10b981; }
+.theme-light .hover\:bg-emerald-500\/10:hover { background-color: rgb(16 185 129 / 0.1); }
+.theme-light .hover\:bg-emerald-500\/20:hover { background-color: rgb(16 185 129 / 0.2); }
+.theme-light .hover\:bg-emerald-700:hover { background-color: #047857; }
+.theme-light .hover\:bg-rose-500\/20:hover { background-color: rgb(244 63 94 / 0.2); }
+.theme-light .hover\:bg-rose-950\/40:hover { background-color: rgb(255 228 230 / 0.4); }
+.theme-light .hover\:bg-sky-500:hover { background-color: #0ea5e9; }
+.theme-light .hover\:bg-sky-500\/10:hover { background-color: rgb(14 165 233 / 0.1); }
+.theme-light .hover\:bg-sky-500\/20:hover { background-color: rgb(14 165 233 / 0.2); }
+.theme-light .hover\:bg-sky-600:hover { background-color: #0284c7; }
+.theme-light .hover\:bg-slate-600:hover { background-color: #cbd5e1; }
+.theme-light .hover\:bg-slate-700:hover { background-color: #e2e8f0; }
+.theme-light .hover\:bg-slate-700\/20:hover { background-color: rgb(226 232 240 / 0.2); }
+.theme-light .hover\:bg-slate-700\/30:hover { background-color: rgb(226 232 240 / 0.3); }
+.theme-light .hover\:bg-slate-800:hover { background-color: #ffffff; }
+.theme-light .hover\:bg-slate-800\/60:hover { background-color: rgb(255 255 255 / 0.6); }
+.theme-light .hover\:border-amber-500:hover { border-color: #f59e0b; }
+.theme-light .hover\:border-amber-500\/50:hover { border-color: rgb(245 158 11 / 0.5); }
+.theme-light .hover\:border-emerald-500\/50:hover { border-color: rgb(16 185 129 / 0.5); }
+.theme-light .hover\:border-rose-500\/30:hover { border-color: rgb(244 63 94 / 0.3); }
+.theme-light .hover\:border-rose-500\/40:hover { border-color: rgb(244 63 94 / 0.4); }
+.theme-light .hover\:border-rose-500\/50:hover { border-color: rgb(244 63 94 / 0.5); }
+.theme-light .hover\:text-amber-300:hover { color: #b45309; }
+.theme-light .hover\:text-amber-400:hover { color: #b45309; }
+.theme-light .hover\:text-amber-500:hover { color: #b45309; }
+.theme-light .hover\:text-black:hover { color: #000000; }
+.theme-light .hover\:text-rose-400:hover { color: #be123c; }
+.theme-light .hover\:text-rose-500:hover { color: #be123c; }
+.theme-light .hover\:text-rose-700:hover { color: #be123c; }
+.theme-light .hover\:text-sky-300:hover { color: #0369a1; }
+.theme-light .hover\:text-slate-200:hover { color: #1e293b; }
+.theme-light .hover\:text-slate-300:hover { color: #334155; }
+.theme-light .hover\:text-slate-400:hover { color: #475569; }
+.theme-light .hover\:text-white:hover { color: #ffffff; }
+.theme-light .placeholder\:text-slate-500::placeholder { color: #64748b; }
+.theme-light .placeholder\:text-slate-600::placeholder { color: #64748b; }
